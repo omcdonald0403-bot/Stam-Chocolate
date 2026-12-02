@@ -22,7 +22,7 @@ nav { background:var(--chocolate-dark); padding:20px 7%; display:flex; align-ite
 .eyebrow { font-size:14px; letter-spacing:3px; font-weight:900; color:var(--accent-rose); font-family:Arial,Helvetica,sans-serif; text-transform:uppercase; }
 h1 { font-size:clamp(38px,6vw,70px); line-height:1.1; margin:25px 0; font-weight:900; color:var(--chocolate-dark); }
 .hero p { font-size:20px; line-height:1.6; margin-bottom:35px; color:var(--chocolate-light); }
-.button { display:inline-block; background:var(--peach); color:var(--accent-rose); border:0; padding:17px 30px; border-radius:999px; font-weight:900; font-size:15px; font-family:Arial,Helvetica,sans-serif; transition:.2s; margin:6px; }
+.button { display:inline-block; background:var(--peach); color:var(--accent-rose); border:0; padding:17px 30px; border-radius:999px; font-weight:900; font-size:15px; font-family:Arial,Helvetica,sans-serif; transition:all .25s ease; }
 .button:hover { background:#e6b18f; transform:translateY(-3px); }
 .button-dark { background:var(--chocolate-dark); color:var(--white); }
 .button-dark:hover { background:var(--chocolate-light); }
@@ -55,13 +55,13 @@ footer a { color:var(--gold); font-weight:bold; margin:0 12px; }
 footer p { color:#e3c9b9; font-size:14px; }
 .team-members { display:grid; grid-template-columns:repeat(5, minmax(0, 200px)); justify-content:start; gap:20px; margin-top:20px; }
 .team-member { width:100%; min-width:0; text-align:left; }
-.team-photo, .team-photo-placeholder { display:block; width:200%; max-width:100px; height:200px; border-radius:15px; }
+.team-photo, .team-photo-placeholder { display:block; width:200px; height:200px; border-radius:15px; }
 .team-photo { object-fit:cover; box-shadow:0 10px 30px rgba(74,33,24,.18); }
 .team-photo-placeholder { visibility:hidden; }
-.team-caption { min-height:78px; margin:10px 0 0; padding:14px 16px; background:var(--chocolate-dark); color:var(--white); border:1px solid var(--chocolate-light); border-radius:10px; font-family:Arial,Helvetica,sans-serif; font-size:16px; line-height:1.5; box-shadow:0 6px 16px rgba(44,26,20,.18); }
+.team-caption { min-height:78px; margin:10px 0 0; padding:14px 16px; background:var(--chocolate-dark); color:var(--white); border:1px solid var(--chocolate-light); border-radius:10px; font-family:Arial,Helvetica,sans-serif; }
 @media (max-width:1100px) { .team-members { grid-template-columns:repeat(3, minmax(0, 200px)); } }
 @media (max-width:900px) { .team-members { grid-template-columns:repeat(2, minmax(0, 200px)); } }
-@media (max-width:750px) { .treats-grid,.family-grid { grid-template-columns:1fr; } nav { justify-content:center; text-align:center; } .nav-links { justify-content:center; gap:15px; } .hero { min-height:550px; } .hero-content { padding:35px 20px; } .hero p { font-size:17px; } .section { padding:60px 18px; } }
+@media (max-width:750px) { .treats-grid,.family-grid { grid-template-columns:1fr; } nav { justify-content:center; text-align:center; } .nav-links { justify-content:center; gap:15px; } .hero { min-height:520px; } }
 @media (max-width:480px) { .team-members { grid-template-columns:minmax(0, 200px); justify-content:center; } }
 </style>
 </head>
@@ -102,7 +102,7 @@ footer p { color:#e3c9b9; font-size:14px; }
   <div class="container gelato-content">
     <span class="eyebrow">OUR WORK WITH CHOCOLATERIE STAM</span>
     <h2 class="section-title">Executive Summary</h2>
-    <p>As a group we have been working with Chocolaterie Stam, specifically the Ames store for our Digital Marketing course. Throughout the semester we have conducted a website audit on the company's current website, in order to offer suggestions for improvement while applying course material. For example, maximizing web presence, best web development practices (UX and UI design), click-through rate, SEO performance, and more. Our audit report was helpful in identifying opportunities to improve Chocolaterie Stam's web presence. We also have drafted an ideal display ad campaign to promote the company's newer products, while considering the younger demographic. Lastly we created a proposed email marketing page with the introduction of a rewards system on our webpage to increase Stam's brand awareness overall.</p>
+    <p>As a group we have been working with Chocolaterie Stam, specifically the Ames store for our Digital Marketing course. Throughout the semester we have conducted a website audit on the company's digital presence and developed recommendations for improving their online marketing and customer engagement.</p>
   </div>
 </section>
 <section class="section family-section" id="family">
@@ -124,13 +124,13 @@ footer p { color:#e3c9b9; font-size:14px; }
   <div class="container">
     <h2 class="section-title">VISIT US TODAY</h2>
     <p class="section-description">Step inside Chocolaterie Stam and indulge in a sweet escape.</p>
-    <div class="location-box"><h3>CHOCOLATERIE STAM</h3><p>230 Main Street<br>Ames, Iowa 50010</p><p>Bonbons, truffles, hand-crafted gelato, coffee, and warm Dutch hospitality.</p><a href="https://stamchocolate.com" target="_blank" rel="noopener noreferrer" class="button">OFFICIAL WEBSITE</a></div>
+    <div class="location-box"><h3>CHOCOLATERIE STAM</h3><p>230 Main Street<br>Ames, Iowa 50010</p><p>Bonbons, truffles, hand-crafted gelato, coffee, and warm Dutch hospitality.</p><a href="https://stamchocolate.com" target="_blank" rel="noopener noreferrer" class="button">GET DIRECTIONS</a></div>
   </div>
 </section>
 <footer>
   <h2>CHOCOLATERIE STAM</h2>
   <p>Treating every patron and employee as an extension of your family.</p>
-  <div><a href="index.html">Home</a><a href="#treats">Our Treats</a><a href="Ads.html">Ad Page</a><a href="email.html">Email Marketing</a><a href="audit.html">Audit Report</a><a href="#location">Locations</a></div>
+  <div><a href="index.html">Home</a><a href="#treats">Our Treats</a><a href="Ads.html">Ad Page</a><a href="email.html">Email Marketing</a><a href="audit.html">Audit Report</a><a href="#location">Location</a></div>
   <p style="margin-top:30px">&copy; Chocolaterie Stam. All rights reserved.</p>
 </footer>
 </body>
