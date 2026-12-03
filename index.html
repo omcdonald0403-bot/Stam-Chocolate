@@ -60,6 +60,8 @@ footer p { color:#e3c9b9; font-size:14px; }
 .team-photo.tate-photo { object-position:center 20%; }
 .team-photo.olivia-photo { object-position:center 25%; }
 .team-photo-placeholder { visibility:hidden; }
+.derek-photo-frame { width:200px; height:200px; overflow:hidden; border-radius:15px; box-shadow:0 10px 30px rgba(74,33,24,.18); }
+.derek-photo-frame .team-photo { transform:scale(1.2); box-shadow:none; }
 .team-caption { min-height:78px; margin:10px 0 0; padding:14px 16px; background:var(--chocolate-dark); color:var(--white); border:1px solid var(--chocolate-light); border-radius:10px; font-family:Arial,Helvetica,sans-serif; font-weight:bold; }
 @media (max-width:1100px) { .team-members { grid-template-columns:repeat(3, minmax(0, 200px)); } }
 @media (max-width:900px) { .team-members { grid-template-columns:repeat(2, minmax(0, 200px)); } }
@@ -124,7 +126,7 @@ footer p { color:#e3c9b9; font-size:14px; }
         <p class="team-caption">Lauren Bock<br></p>
       </div>
       <div class="team-member">
-        <img src="Derek-Photo.jpeg" alt="Derek Everson" class="team-photo">
+        <div class="derek-photo-frame"><img src="Derek-Photo.jpeg" alt="Derek Everson" class="team-photo"></div>
         <p class="team-caption">Derek Everson<br></p>
       </div>
       <div class="team-member"><div class="team-photo-placeholder" aria-hidden="true"></div><p class="team-caption">Hadley Bell<br></p></div>
