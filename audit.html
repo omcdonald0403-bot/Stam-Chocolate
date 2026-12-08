@@ -1,1 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Website audit report for Chocolaterie Stam covering performance, UI and UX, SEO, and top recommendations.">
+  <title>Website Audit Report | Chocolaterie Stam</title>
+  <style>
+    :root {
+      --gold: #d4af37;
+      --cream: #fdf1e8;
+      --chocolate-dark: #2c1a14;
+      --chocolate-light: #4a2118;
+      --white: #fff;
+      --accent-rose: #861d1b;
+      --peach: #d9956b;
+    }
 
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Georgia, 'Times New Roman', serif;
+      background: var(--cream);
+      color: var(--chocolate-dark);
+      line-height: 1.7;
+    }
+    a { text-decoration: none; }
+
+    nav {
+      background: var(--chocolate-dark);
+      padding: 20px 7%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+    .logo {
+      color: var(--white);
+      font: 900 24px Arial, Helvetica, sans-serif;
+      letter-spacing: 1px;
+    }
+    .logo span { color: var(--gold); }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 25px;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .nav-links a {
+      color: var(--white);
+      font-weight: bold;
+      font-size: 14px;
+      letter-spacing: .5px;
+    }
+    .nav-links a:hover { color: var(--gold); }
+
+    .hero {
+      min-height: 360px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 55px 20px;
+      text-align: center;
+      background: radial-gradient(ellipse at top, #f8d9c8, var(--cream) 70%);
+    }
+    .hero-content {
+      max-width: 850px;
+      background: rgba(255, 255, 255, .55);
+      padding: 40px 35px;
+      border: 2px solid #d6a17f;
+      border-radius: 18px;
+      box-shadow: 0 18px 50px rgba(74, 33, 24, .12);
+    }
+    .eyebrow {
+      color: var(--accent-rose);
+      font: 900 14px Arial, Helvetica, sans-serif;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 18px 0 12px;
+      color: var(--chocolate-dark);
+      font-size: clamp(38px, 6vw, 68px);
+      line-height: 1.1;
+    }
+    .hero p {
+      max-width: 680px;
+      margin: 0 auto;
+      color: var(--chocolate-light);
+      font-size: 18px;
+    }
+
+    main { padding: 75px 20px; }
+    .report-container {
+      max-width: 980px;
+      margin: auto;
+    }
+    .report-section {
+      margin-bottom: 28px;
+      padding: 38px 42px;
+      background: var(--white);
+      border: 1px solid #dcc1ad;
+      border-radius: 15px;
+      box-shadow: 0 12px 35px rgba(74, 33, 24, .08);
+    }
+    .report-section h2 {
+      margin: 0 0 18px;
+      color: var(--accent-rose);
+      font: 900 clamp(24px, 4vw, 36px) Arial, Helvetica, sans-serif;
+      letter-spacing: .5px;
+    }
+    .report-section h2::after {
+      content: '';
+      display: block;
+      width: 72px;
+      height: 4px;
+      margin-top: 12px;
+      border-radius: 999px;
+      background: var(--gold);
+    }
+    .report-section p {
+      margin: 0;
+      color: var(--chocolate-light);
+      font-size: 17px;
+    }
+
+    .recommendations {
+      background: var(--chocolate-dark);
+      color: var(--white);
+    }
+    .recommendations h2 { color: var(--gold); }
+    .recommendations p { color: #f3e5dc; }
+
+    .button {
+      display: inline-block;
+      margin-top: 28px;
+      padding: 16px 28px;
+      border-radius: 999px;
+      background: var(--peach);
+      color: var(--accent-rose);
+      font: 900 15px Arial, Helvetica, sans-serif;
+      transition: background .2s, transform .2s;
+    }
+    .button:hover {
+      background: #e6b18f;
+      transform: translateY(-3px);
+    }
+
+    footer {
+      background: var(--chocolate-dark);
+      color: var(--white);
+      text-align: center;
+      padding: 40px 20px;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    footer h2 {
+      margin: 0 0 8px;
+      color: var(--gold);
+      font-size: 28px;
+    }
+    footer a {
+      margin: 0 12px;
+      color: var(--gold);
+      font-weight: bold;
+    }
+    footer p {
+      color: #e3c9b9;
+      font-size: 14px;
+    }
+
+    @media (max-width: 750px) {
+      nav { justify-content: center; text-align: center; }
+      .nav-links { justify-content: center; gap: 15px; }
+      .hero { min-height: 320px; }
+      main { padding: 45px 15px; }
+      .report-section { padding: 28px 22px; }
+      footer a { display: inline-block; margin: 8px; }
+    }
+  </style>
+</head>
+<body>
+  <nav aria-label="Main navigation">
+    <a href="index.html" class="logo">CHOCOLATERIE <span>STAM</span></a>
+    <div class="nav-links">
+      <a href="index.html">HOME</a>
+      <a href="index.html#treats">OUR TREATS</a>
+      <a href="Ads.html">AD PAGE</a>
+      <a href="email.html">EMAIL MARKETING</a>
+      <a href="audit.html">AUDIT REPORT</a>
+      <a href="index.html#location">FIND US</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-content">
+      <span class="eyebrow">Digital Marketing Website Review</span>
+      <h1>Website Audit Report</h1>
+      <p>Findings and recommendations for performance, shopping experience, search visibility, and accessibility.</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="report-container">
+      <section class="report-section">
+        <h2>Executive Summary</h2>
+        <p>Overall, Chocolaterie Stam’s website is easy to navigate and provides customers with convenient options for shipping, delivery, and pickup. However, the most significant issue identified was website performance, with the homepage taking over 19 seconds to display its main content. Improving loading speeds, shopping navigation, and search engine visibility could help increase customer engagement and online sales.</p>
+      </section>
+
+      <section class="report-section">
+        <h2>Technical / Performance Audit</h2>
+        <p>The performance audit conducted using Chrome Developer Tools identified several areas for improvement. Along with the homepage’s 19-second loading time, the website received significantly lower mobile performance scores than desktop scores. High Total Blocking Time, shifting page elements, and large JavaScript files also contributed to performance issues. Optimizing these resources could create a faster, more responsive shopping experience and reduce customer frustration.</p>
+      </section>
+
+      <section class="report-section">
+        <h2>UI/UX Audit</h2>
+        <p>Five group members completed 15 customer shopping tasks. Shipping took the longest at an average of 1 minute and 46 seconds, followed by delivery at 1 minute and 11 seconds and pickup at 55 seconds. The most common challenges included payment errors, loading delays, and unavailable delivery times. Although the website is generally easy to navigate, clearer shopping buttons, stronger product imagery, and more accessible contact information would improve the customer experience. Future customer task tests should stop before checkout to evaluate navigation without requiring payment information.</p>
+      </section>
+
+      <section class="report-section">
+        <h2>SEO Audit</h2>
+        <p>The search engine audit revealed limited visibility for several selected keywords. The original report referenced keywords such as “coffee” and “desserts,” but it did not record their exact search positions. Several website pages also lack descriptive content, relevant headings, and optimized page titles. Updating the homepage heading from “Welcome to Wonderful!” to something more descriptive, such as “Fine European-Style Chocolates &amp; Desserts,” could help search engines better understand the business and improve its visibility.</p>
+      </section>
+
+      <section class="report-section recommendations">
+        <h2>Top Five Recommendations</h2>
+        <p>The first and most important recommendation is to improve website performance by reducing homepage loading times and optimizing the mobile experience. Second, Chocolaterie Stam should improve shopping navigation by creating clearer calls to action and addressing payment errors and loading delays. Third, the website should improve its search engine visibility by incorporating relevant keywords, descriptive headings, and optimized page titles. Fourth, creating a dedicated Contact page with store locations, business hours, and contact information would improve accessibility and customer trust. Finally, improving the website’s visual design through stronger color contrast, consistent buttons, shorter descriptions, and engaging product photography would create a more appealing and user-friendly shopping experience.</p>
+        <a href="index.html" class="button">RETURN TO HOME</a>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <h2>CHOCOLATERIE STAM</h2>
+    <p>Treating every patron and employee as an extension of our family.</p>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="index.html#treats">Our Treats</a>
+      <a href="Ads.html">Ad Page</a>
+      <a href="email.html">Email Marketing</a>
+      <a href="audit.html">Audit Report</a>
+    </div>
+    <p style="margin-top:30px">&copy; Chocolaterie Stam. All rights reserved.</p>
+  </footer>
+</body>
+</html>
