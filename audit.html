@@ -131,7 +131,21 @@
       color: var(--white);
     }
     .recommendations h2 { color: var(--gold); }
-    .recommendations p { color: #f3e5dc; }
+    .recommendation-list {
+      margin: 0;
+      padding-left: 28px;
+      color: #f3e5dc;
+      font-size: 17px;
+    }
+    .recommendation-list li {
+      margin-bottom: 14px;
+      padding-left: 8px;
+    }
+    .recommendation-list li::marker {
+      color: var(--gold);
+      font-family: Arial, Helvetica, sans-serif;
+      font-weight: 900;
+    }
 
     .button {
       display: inline-block;
@@ -225,7 +239,13 @@
 
       <section class="report-section recommendations">
         <h2>Top Five Recommendations</h2>
-        <p>The first and most important recommendation is to improve website performance by reducing homepage loading times and optimizing the mobile experience. Second, Chocolaterie Stam should improve shopping navigation by creating clearer calls to action and addressing payment errors and loading delays. Third, the website should improve its search engine visibility by incorporating relevant keywords, descriptive headings, and optimized page titles. Fourth, creating a dedicated Contact page with store locations, business hours, and contact information would improve accessibility and customer trust. Finally, improving the website’s visual design through stronger color contrast, consistent buttons, shorter descriptions, and engaging product photography would create a more appealing and user-friendly shopping experience.</p>
+        <ol class="recommendation-list">
+          <li><strong>Improve Website Performance:</strong> Reduce homepage loading times and optimize the mobile experience.</li>
+          <li><strong>Enhance Shopping Navigation:</strong> Create clearer calls to action and address payment errors and loading delays.</li>
+          <li><strong>Increase Search Engine Visibility:</strong> Incorporate relevant keywords, descriptive headings, and optimized page titles.</li>
+          <li><strong>Create a Dedicated Contact Page:</strong> Include store locations, business hours, and contact information to improve accessibility and customer trust.</li>
+          <li><strong>Strengthen the Website’s Visual Design (UI):</strong> Use stronger color contrast, consistent button styling, shorter product descriptions, and engaging product photography to create a more appealing and user-friendly shopping experience.</li>
+        </ol>
         <a href="index.html" class="button">RETURN TO HOME</a>
       </section>
     </div>
